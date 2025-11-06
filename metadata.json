@@ -1,0 +1,5 @@
+{
+  "name": "AI Bill Splitter",
+  "description": "An intelligent bill splitting application that uses Gemini to parse a receipt image and allows users to split the bill using natural language commands in a chat interface.",
+  "requestFramePermissions": []
+}
